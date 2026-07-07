@@ -1,6 +1,6 @@
 import { defineConfig } from 'vitepress'
 const isProd = process.env.NODE_ENV === 'production';
-const repo = 'nextjs';
+const repo = 'dsa';
 export const base = isProd ? `/${repo}/` : '/';
 export default defineConfig({
   title: "DSA Mastery",
